@@ -57,8 +57,7 @@ Check [Keep a Changelog](https://keepachangelog.com/) for recommendations on how
 - chore: update dependencies
 - chore: bump shfmt to 3.12.0
 
-Since the original package no longer maintained, I try to fork this package, fix this issue and re-publish new package
-to marketplace.
+Since the original package no longer maintained, I try to fork this package, fix this issue and re-publish new package to marketplace.
 
 ## 0.0.0
 
